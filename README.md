@@ -99,3 +99,4 @@ Dvojezična web aplikacija za evidenciju vozila, servisne historije, kilometraž
 Sarajevo, Bosnia and Herzegovina
 
 [GitHub](https://github.com/ajlaelkaz02-source)
+- [Personal Portfolio / Lični portfolio](https://ajlaelkaz02-source.github.io/frontend-portfolio/)
