@@ -37,7 +37,7 @@ A bilingual vehicle maintenance management web application for tracking vehicles
 
 **Technologies:** React, TypeScript, Tailwind CSS, Supabase and Lovable.
 
-[Source Code](https://github.com/ajlaelkaz02-source/autotrack-almir) | [Live Demo](https://autotrack-almir.lovable.app)
+[Source Code](https://github.com/almir-fejzic/autotrack-almir) | [Live Demo](https://autotrack-almir.lovable.app)
 
 ### Currently Learning
 
@@ -82,7 +82,7 @@ Dvojezična web aplikacija za evidenciju vozila, servisne historije, kilometraž
 
 **Tehnologije:** React, TypeScript, Tailwind CSS, Supabase i Lovable.
 
-[Izvorni kod](https://github.com/ajlaelkaz02-source/autotrack-almir) | [Pokreni aplikaciju](https://autotrack-almir.lovable.app)
+[Izvorni kod](https://github.com/almir-fejzic/autotrack-almir) | [Pokreni aplikaciju](https://autotrack-almir.lovable.app)
 
 ### Trenutno učim
 
@@ -98,5 +98,5 @@ Dvojezična web aplikacija za evidenciju vozila, servisne historije, kilometraž
 
 Sarajevo, Bosnia and Herzegovina
 
-[GitHub](https://github.com/ajlaelkaz02-source)
-- [Personal Portfolio / Lični portfolio](https://ajlaelkaz02-source.github.io/frontend-portfolio/)
+- [GitHub](https://github.com/almir-fejzic)
+- [Personal Portfolio / Lični portfolio](https://almir-fejzic.github.io/frontend-portfolio/)
